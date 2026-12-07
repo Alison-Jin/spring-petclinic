@@ -30,6 +30,7 @@ import jakarta.persistence.MappedSuperclass;
  * @author Juergen Hoeller
  */
 @MappedSuperclass
+// hello world1
 public class BaseEntity implements Serializable {
 
 	@Id
